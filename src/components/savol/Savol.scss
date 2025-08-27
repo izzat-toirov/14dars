@@ -1,0 +1,21 @@
+.savol{
+    color: white;
+    background: #130C35;
+    padding: 96px 0;
+    .title{
+        color: white;
+    }
+    &-wrapper{
+        margin-top: 46px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    &-card{
+        display: flex;
+        justify-content: space-between;
+        max-width: 900px;
+        border: 1px solid white;
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,38 @@
+.product{
+    &-wrapper{
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    &-card{
+        max-width: 360px;
+        text-align: center;
+        &__image{
+            span {
+                position: absolute;
+                bottom: -375px;
+                left: 19%;
+                transform: translateX(-50%);
+                width: 60px;
+                height: 60px;
+                background-color: #00C5DE;
+                border-radius: 50%;
+        }
+    }
+    &__body {
+        margin-top: 50px;
+        h2 {
+            color: #00C5DE;
+            font-size: 20px;
+            margin-bottom: 10px;
+          }
+    
+          p {
+            color: #6A6A6A;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 57px;
+          }
+    }
+}
+}
